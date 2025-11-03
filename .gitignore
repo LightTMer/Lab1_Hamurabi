@@ -10,7 +10,14 @@ compile_commands.json
 CTestTestfile.cmake
 _deps
 CMakeUserPresets.json
-
+.cmake/
+.ninja_deps
+.ninja_log
+build.ninja
+VSInheritEnvironments.txt
+lab1.exe
+lab1.ilk
+lab1.pdb
 # CLion
 #  JetBrains specific template is maintained in a separate JetBrains.gitignore that can
 #  be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
